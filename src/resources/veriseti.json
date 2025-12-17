@@ -1,0 +1,118 @@
+{
+  "duraklar": [
+    { "ad": "bus_sekapark", "enlem": 40.76520, "boylam": 29.96190, "tip": "bus" },
+    { "ad": "bus_41burda", "enlem": 40.77731, "boylam": 29.92512, "tip": "bus" },
+    { "ad": "bus_symbolavm", "enlem": 40.77788, "boylam": 29.94991, "tip": "bus" },
+    { "ad": "bus_yahyakaptan", "enlem": 40.770965, "boylam": 29.959499, "tip": "bus" },
+    { "ad": "bus_otogar", "enlem": 40.78259, "boylam": 29.94628, "tip": "bus" },
+    { "ad": "bus_umuttepe", "enlem": 40.82103, "boylam": 29.91843, "tip": "bus" },
+    { "ad": "tram_sekapark", "enlem": 40.76200, "boylam": 29.96550, "tip": "tram" },
+    { "ad": "tram_halkevi", "enlem": 40.76350, "boylam": 29.93870, "tip": "tram" },
+    { "ad": "tram_yahyakaptan", "enlem": 40.77160, "boylam": 29.96010, "tip": "tram" },
+    { "ad": "tram_otogar", "enlem": 40.78245, "boylam": 29.94610, "tip": "tram" }
+  ],
+  "kenarlar": [
+    {
+      "kaynak": "tram_sekapark",
+      "hedef": "tram_halkevi",
+      "mesafe": 3.0,
+      "sure": 7,
+      "ucret": 1.5,
+      "tip": "tram"
+    },
+    {
+      "kaynak": "bus_sekapark",
+      "hedef": "bus_41burda",
+      "mesafe": 4.5,
+      "sure": 14,
+      "ucret": 3.5,
+      "tip": "bus"
+    },
+    {
+      "kaynak": "bus_sekapark",
+      "hedef": "bus_symbolavm",
+      "mesafe": 4.0,
+      "sure": 12,
+      "ucret": 3.5,
+      "tip": "bus"
+    },
+    {
+      "kaynak": "bus_yahyakaptan",
+      "hedef": "bus_sekapark",
+      "mesafe": 2.0,
+      "sure": 8,
+      "ucret": 2.5,
+      "tip": "bus"
+    },
+    {
+      "kaynak": "bus_otogar",
+      "hedef": "bus_sekapark",
+      "mesafe": 3.5,
+      "sure": 10,
+      "ucret": 3.0,
+      "tip": "bus"
+    },
+    {
+      "kaynak": "tram_yahyakaptan",
+      "hedef": "tram_sekapark",
+      "mesafe": 2.0,
+      "sure": 6,
+      "ucret": 2.0,
+      "tip": "tram"
+    },
+    {
+      "kaynak": "bus_yahyakaptan",
+      "hedef": "bus_umuttepe",
+      "mesafe": 5.0,
+      "sure": 12,
+      "ucret": 4.0,
+      "tip": "bus"
+    },
+    {
+      "kaynak": "tram_otogar",
+      "hedef": "tram_yahyakaptan",
+      "mesafe": 1.2,
+      "sure": 5,
+      "ucret": 2.5,
+      "tip": "tram"
+    }
+  ],
+  "aktarmalar": [
+    {
+      "kaynakDurak": "tram_sekapark",
+      "hedefDurak": "bus_sekapark",
+      "sure": 3,
+      "ucret": 0.0
+    },
+    {
+      "kaynakDurak": "bus_sekapark",
+      "hedefDurak": "tram_sekapark",
+      "sure": 3,
+      "ucret": 0.0
+    },
+    {
+      "kaynakDurak": "tram_yahyakaptan",
+      "hedefDurak": "bus_yahyakaptan",
+      "sure": 2,
+      "ucret": 0.0
+    },
+    {
+      "kaynakDurak": "bus_yahyakaptan",
+      "hedefDurak": "tram_yahyakaptan",
+      "sure": 2,
+      "ucret": 0.0
+    },
+    {
+      "kaynakDurak": "tram_otogar",
+      "hedefDurak": "bus_otogar",
+      "sure": 2,
+      "ucret": 0.5
+    },
+    {
+      "kaynakDurak": "bus_otogar",
+      "hedefDurak": "tram_otogar",
+      "sure": 2,
+      "ucret": 0.5
+    }
+  ]
+}
