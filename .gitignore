@@ -1,4 +1,9 @@
-### IntelliJ IDEA ###
+.idea/
+*.iml
+out/
+target/
+.DS_Store
+^### IntelliJ IDEA ###
 out/
 !**/src/main/**/out/
 !**/src/test/**/out/
